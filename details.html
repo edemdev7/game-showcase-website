@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Détails du jeu - GameVerse</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">GameVerse</div>
+            <nav>
+                <a href="index.html" class="nav-link">← Retour aux jeux</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div id="game-details" class="game-details">
+            <!-- Les détails seront injectés ici par JavaScript -->
+        </div>
+
+        <section class="comments-section">
+            <h2>Commentaires et Notes</h2>
+            
+            <!-- Conteneur pour Remark42 -->
+            <div id="remark42-container">
+                <div style="text-align: center; padding: 20px;">
+                    <p>Chargement des commentaires...</p>
+                </div>
+                <div id="remark42"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 GameVerse. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="remark42-integration.js"></script>
+    <script src="details.js"></script>
+</body>
+</html>
